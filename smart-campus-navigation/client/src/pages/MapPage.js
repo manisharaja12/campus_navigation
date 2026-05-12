@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import axios from 'axios';
 import MapView from '../components/MapView';
 
-const BACKEND_BASE_URL = 'http://localhost:5000';
+const BACKEND_BASE_URL = 'https://campus-nav-backend-3.onrender.com';
 
 const locations = [
   { name: 'Main Gate', latitude: 10.827944, longitude: 77.060528 },
